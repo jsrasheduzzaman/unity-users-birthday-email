@@ -43,3 +43,218 @@
   -ms-transform: translateX(26px);
   transform: translateX(26px);
 }
+
+/* Birthday email settings page */
+.users_page_unity-users-birthday-emails #wpcontent {
+  background: #f4f6fa;
+}
+
+.users_page_unity-users-birthday-emails .wrap {
+  width: auto;
+  max-width: none;
+  margin: 28px 24px 48px 0;
+}
+
+.users_page_unity-users-birthday-emails .wrap > h1 {
+  position: relative;
+  margin: 0 0 26px;
+  padding: 0 0 18px;
+  border-bottom: 1px solid #dce3ed;
+  color: #17243b;
+  font-size: 28px;
+  font-weight: 650;
+  letter-spacing: -0.035em;
+}
+
+.users_page_unity-users-birthday-emails .wrap > h1::after {
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 58px;
+  height: 3px;
+  border-radius: 3px 3px 0 0;
+  background: #5575bc;
+  content: "";
+}
+
+.users_page_unity-users-birthday-emails .wrap > form,
+.users_page_unity-users-birthday-emails .wrap > table,
+.users_page_unity-users-birthday-emails .wrap > p {
+  box-sizing: border-box;
+  padding: 24px;
+  border: 1px solid #e3e8f0;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 5px 18px rgba(28, 45, 78, 0.045);
+}
+
+.users_page_unity-users-birthday-emails .wrap > form:first-of-type {
+  position: relative;
+  margin: 0 0 38px;
+  padding: 12px 28px 22px;
+  overflow: hidden;
+}
+
+.users_page_unity-users-birthday-emails .wrap > form:first-of-type::before {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #263b63, #7791c7 58%, #d9e2f2);
+  content: "";
+}
+
+.users_page_unity-users-birthday-emails .form-table {
+  margin-top: 0;
+}
+
+.users_page_unity-users-birthday-emails .form-table th {
+  width: 230px;
+  padding: 20px 24px 20px 0;
+  color: #27364d;
+  font-weight: 600;
+}
+
+.users_page_unity-users-birthday-emails .form-table td {
+  padding: 14px 10px;
+}
+
+.users_page_unity-users-birthday-emails .form-table tr + tr th,
+.users_page_unity-users-birthday-emails .form-table tr + tr td {
+  border-top: 1px solid #edf0f5;
+}
+
+.users_page_unity-users-birthday-emails .form-table input[type="text"],
+.users_page_unity-users-birthday-emails .form-table input[type="email"],
+.users_page_unity-users-birthday-emails .form-table input[type="number"] {
+  width: min(100%, 480px);
+  min-height: 40px;
+  padding: 7px 11px;
+  border: 1px solid #cbd4e1;
+  border-radius: 7px;
+  box-shadow: none;
+}
+
+.users_page_unity-users-birthday-emails .form-table input:focus {
+  border-color: #5575bc;
+  box-shadow: 0 0 0 2px rgba(85, 117, 188, 0.14);
+}
+
+.users_page_unity-users-birthday-emails .wrap > h2 {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin: 38px 0 16px;
+  color: #17243b;
+  font-size: 19px;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+
+.users_page_unity-users-birthday-emails .wrap > h2::before {
+  width: 4px;
+  height: 21px;
+  border-radius: 3px;
+  background: #7791c7;
+  content: "";
+}
+
+.users_page_unity-users-birthday-emails .wp-list-table {
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid #e3e8f0;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 5px 18px rgba(28, 45, 78, 0.045);
+}
+
+.users_page_unity-users-birthday-emails .wp-list-table thead th,
+.users_page_unity-users-birthday-emails .wp-list-table thead td {
+  padding: 13px 14px;
+  border-bottom: 1px solid #e5eaf1;
+  background: #f8f9fc;
+  color: #526078;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.065em;
+  text-transform: uppercase;
+}
+
+.users_page_unity-users-birthday-emails .wp-list-table tbody th,
+.users_page_unity-users-birthday-emails .wp-list-table tbody td {
+  padding: 14px;
+  border-bottom: 1px solid #edf0f5;
+  color: #29374c;
+  transition: background-color 160ms ease;
+}
+
+.users_page_unity-users-birthday-emails .wp-list-table tbody tr:hover th,
+.users_page_unity-users-birthday-emails .wp-list-table tbody tr:hover td {
+  background: #f2f5fb;
+}
+
+.users_page_unity-users-birthday-emails .wp-list-table tbody tr:last-child th,
+.users_page_unity-users-birthday-emails .wp-list-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.users_page_unity-users-birthday-emails .wp-list-table.striped > tbody > :nth-child(odd) {
+  background: #fff;
+}
+
+.users_page_unity-users-birthday-emails .wp-list-table.striped > tbody > :nth-child(even) {
+  background: #fafbfe;
+}
+
+.users_page_unity-users-birthday-emails .submit .button-primary {
+  min-height: 40px;
+  padding: 0 17px;
+  border: 0;
+  border-radius: 7px;
+  background: #263b63;
+  box-shadow: 0 3px 8px rgba(38, 59, 99, 0.18);
+  font-weight: 600;
+}
+
+.users_page_unity-users-birthday-emails .submit .button-primary:hover,
+.users_page_unity-users-birthday-emails .submit .button-primary:focus {
+  background: #1d2f52;
+}
+
+.users_page_unity-users-birthday-emails .wrap > p {
+  margin: 0 0 28px;
+  color: #66738a;
+}
+
+.users_page_unity-users-birthday-emails .notice {
+  margin: 12px 0 18px;
+  border-radius: 7px;
+}
+
+@media screen and (max-width: 782px) {
+  .users_page_unity-users-birthday-emails .wrap {
+    margin: 18px 12px 32px 0;
+  }
+
+  .users_page_unity-users-birthday-emails .wrap > form,
+  .users_page_unity-users-birthday-emails .wrap > table,
+  .users_page_unity-users-birthday-emails .wrap > p {
+    padding: 16px;
+  }
+
+  .users_page_unity-users-birthday-emails .form-table th,
+  .users_page_unity-users-birthday-emails .form-table td {
+    padding: 10px 0;
+  }
+
+  .users_page_unity-users-birthday-emails .wrap > form:first-of-type {
+    padding: 12px 16px 18px;
+  }
+
+  .users_page_unity-users-birthday-emails .wp-list-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}

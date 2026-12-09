@@ -4,7 +4,7 @@ Donate link: //webfydev.com
 Tags: birthday, user birthday email, birthday email, send birthday email, birth day email
 Requires at least: 5.5.1
 Tested up to: 7.1
-Stable tag: 1.0.8.0
+Stable tag: 1.0.9.0
 Requires PHP: 7.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -109,6 +109,10 @@ Filter CSS added inside the birthday email's `<head>` element.
 
 == Changelog ==
 
+= 1.0.9.0 - 2026-12-09 =
+
+* Security check and UI fixes
+
 = 1.0.8.0 - 2026-09-28 =
 
 * Added an administrator control to enable or disable birthday email sending.
@@ -165,6 +169,6 @@ Filter CSS added inside the birthday email's `<head>` element.
 
 == Upgrade Notice ==
 
-= 1.0.8.0 =
+= 1.0.9.0 =
 
-Review the new birthday lists and email controls under **Users > Birthday Emails Settings**. Automatic sending requires WordPress cron to run, and the configured delivery hour is in UTC.
+Security check and UI fixes
