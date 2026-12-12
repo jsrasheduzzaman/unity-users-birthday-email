@@ -3,8 +3,8 @@ Contributors: webfydev, jsrasheduzzaman
 Donate link: //webfydev.com
 Tags: birthday, user birthday email, birthday email, send birthday email, birth day email
 Requires at least: 5.5.1
-Tested up to: 7.1
-Stable tag: 1.0.9.0
+Tested up to: 7.2
+Stable tag: 1.1.0
 Requires PHP: 7.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -109,6 +109,10 @@ Filter CSS added inside the birthday email's `<head>` element.
 
 == Changelog ==
 
+= 1.1.0 - 2026-12-12
+
+*Security check and fixes
+
 = 1.0.9.0 - 2026-12-09 =
 
 * Security check and UI fixes
@@ -169,6 +173,6 @@ Filter CSS added inside the birthday email's `<head>` element.
 
 == Upgrade Notice ==
 
-= 1.0.9.0 =
+= 1.1.0 =
 
-Security check and UI fixes
+Security check and fixes
